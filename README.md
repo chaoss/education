@@ -71,6 +71,9 @@ We strongly believe that much of what makes open source so great is the incredib
 - [CHAOSS Website](https://chaoss.community/chaoss-education/)
 - [CHAOSS Blog](https://chaoss.community/chaoss-education-project/)
 
+### Sponsor this project
+- [CHAOSS Educational Resources](https://opencollective.com/chaoss/projects/chaoss-education)
+
 ## Video Background
 
 If you need a background image for your video recording, download one from [this drive](https://drive.google.com/drive/folders/10eoK4BuGUcy9p1F4hR0TkMEVO_1I6Fga?usp=drive_link) 
